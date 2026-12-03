@@ -3,7 +3,7 @@ name = "SigmaOS-icon-themes"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Icon themes component for SigmaOS inspired by Arch Linux"
+description = "Icon themes component for SigmaOS SigmaOS-native component"
 upstream = []
 
 [contract]

@@ -1,6 +1,6 @@
 # SigmaOS-icon-themes
 
-Icon themes component for SigmaOS inspired by Arch Linux
+Icon themes component for SigmaOS SigmaOS-native component
 
 - **Category:** Desktop/UI
 - **Engine:** theme_manager
