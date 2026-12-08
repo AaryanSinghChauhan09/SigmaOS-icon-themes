@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-icon-themes: freedesktop icon theme management.
 //!
 //! Parses `index.theme` files (Icon Theme Specification), enumerates

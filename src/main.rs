@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-icon-themes CLI — freedesktop icon theme tool.
 //!
 //!   icons list                 Installed themes
