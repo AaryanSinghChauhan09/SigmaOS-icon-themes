@@ -17,23 +17,28 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-icon-themes <command>\n\
+const USAGE: &str = "usage: sigmaos-icon-themes <command>\n\
          \n\
          commands:\n\
          \x20 list\n\
          \x20 show THEME\n\
          \x20 lookup THEME ICON [SIZE]\n\
-         \x20 dirs"
-    );
+         \x20 dirs";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.is_empty() || args[0] == "-h" || args[0] == "--help" {
-        usage();
+        help();
     }
     match args[0].as_str() {
         "list" => {
