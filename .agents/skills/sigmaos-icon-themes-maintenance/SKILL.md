@@ -1,6 +1,6 @@
 ---
 name: sigmaos-icon-themes-maintenance
-description: Maintain SigmaOS-icon-themes (system): Icon themes component for SigmaOS SigmaOS-native component
+description: "Maintain SigmaOS-icon-themes (system): Icon themes component for SigmaOS SigmaOS-native component"
 ---
 
 # SigmaOS-icon-themes Maintenance & Parity Skill
