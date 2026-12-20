@@ -1,6 +1,6 @@
 # SigmaOS-icon-themes
 
-Icon themes component for SigmaOS SigmaOS-native component
+SigmaOS-icon-themes CLI — freedesktop icon theme tool.
 
 ## Overview
 
