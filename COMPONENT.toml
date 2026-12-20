@@ -3,7 +3,7 @@ name = "SigmaOS-icon-themes"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Icon themes component for SigmaOS SigmaOS-native component"
+description = "SigmaOS-icon-themes CLI — freedesktop icon theme tool"
 upstream = []
 
 [contract]
