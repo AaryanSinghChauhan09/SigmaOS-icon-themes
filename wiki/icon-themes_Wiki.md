@@ -1,10 +1,10 @@
 # SigmaOS-icon-themes Component Wiki
 
-Icon themes component for SigmaOS SigmaOS-native component
+SigmaOS-icon-themes CLI — freedesktop icon theme tool
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-icon-themes`
 - **Maturity:** Implemented
 - **Language:** rust
 
