@@ -7,7 +7,7 @@ description = "SigmaOS-icon-themes CLI — freedesktop icon theme tool"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-icon-themes"]
 depends_on = []
 
 [maturity]
