@@ -1,10 +1,10 @@
 # SigmaOS-icon-themes
 
-SigmaOS-icon-themes CLI — freedesktop icon theme tool.
+Freedesktop icon theme tool.
 
 ## Overview
 
-`SigmaOS-icon-themes` — SigmaOS-icon-themes CLI — freedesktop icon theme tool. It follows the fleet-wide
+`SigmaOS-icon-themes` — Freedesktop icon theme tool. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

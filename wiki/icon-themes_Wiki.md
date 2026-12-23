@@ -1,6 +1,6 @@
 # SigmaOS-icon-themes Component Wiki
 
-SigmaOS-icon-themes CLI — freedesktop icon theme tool
+Freedesktop icon theme tool
 
 ## Component contract
 

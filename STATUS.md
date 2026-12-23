@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS-icon-themes CLI — freedesktop icon theme tool
+- **Description:** Freedesktop icon theme tool
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-icon-themes` · Version `0.1.0` · Kind `theme_manager` · Category `Desktop/UI`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

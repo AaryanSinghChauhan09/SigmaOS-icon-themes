@@ -1,6 +1,6 @@
 # SigmaOS-icon-themes
 
-- **Description:** SigmaOS-icon-themes CLI — freedesktop icon theme tool
+- **Description:** Freedesktop icon theme tool
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~520 non-empty LOC
 - **Tests:** `tests/` present
